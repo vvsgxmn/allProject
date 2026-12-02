@@ -8,7 +8,7 @@
 
 ## 说明
 
-当前共收录 **93** 个项目，详见下表。
+当前共收录 **94** 个项目，详见下表。
 
 ## 项目列表
 
@@ -103,9 +103,10 @@
 | 090 | 校园讲座系统 | https://github.com/vvsgxmn/CampusLecture |
 | 091 | 学生勤工助学系统 | https://github.com/vvsgxmn/StudentWorkStudy |
 | 092 | 新生入学报到系统 | https://github.com/vvsgxmn/FreshmanCheckin |
+| 093 | 毕业生离校系统 | https://github.com/vvsgxmn/GraduationClearance |
 | 094 | 台球俱乐部管理系统 | https://github.com/vvsgxmn/BilliardClub |
 | 095 | 动物管护系统 | https://github.com/vvsgxmn/AnimalCare |
 | 096 | 筷子物流管理系统 | https://github.com/vvsgxmn/ChopstickLogistics |
 | 097 | 婚纱摄影预约平台 | https://github.com/vvsgxmn/WeddingPhoto |
 
-合计 93 个，已关联 93 个。
+合计 94 个，已关联 94 个。
