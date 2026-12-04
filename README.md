@@ -8,7 +8,7 @@
 
 ## 说明
 
-当前共收录 **94** 个项目，详见下表。
+当前共收录 **95** 个项目，详见下表。
 
 ## 项目列表
 
@@ -99,6 +99,7 @@
 | 083 | 校园奖助学金申请系统 | https://github.com/vvsgxmn/CampusScholarship |
 | 084 | 毕业生去向登记系统 | https://github.com/vvsgxmn/GraduateDestination |
 | 085 | 学生竞赛管理系统 | https://github.com/vvsgxmn/StudentCompetition |
+| 086 | 校园消防设施巡检系统 | https://github.com/vvsgxmn/CampusFireInspection |
 | 089 | 校园学习搭子匹配系统 | https://github.com/vvsgxmn/CampusStudyBuddy |
 | 090 | 校园讲座系统 | https://github.com/vvsgxmn/CampusLecture |
 | 091 | 学生勤工助学系统 | https://github.com/vvsgxmn/StudentWorkStudy |
@@ -109,4 +110,4 @@
 | 096 | 筷子物流管理系统 | https://github.com/vvsgxmn/ChopstickLogistics |
 | 097 | 婚纱摄影预约平台 | https://github.com/vvsgxmn/WeddingPhoto |
 
-合计 94 个，已关联 94 个。
+合计 95 个，已关联 95 个。
