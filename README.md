@@ -8,7 +8,7 @@
 
 ## 说明
 
-当前共收录 **98** 个项目，详见下表。
+当前共收录 **99** 个项目，详见下表。
 
 ## 项目列表
 
@@ -112,5 +112,6 @@
 | 096 | 筷子物流管理系统 | https://github.com/vvsgxmn/ChopstickLogistics |
 | 097 | 婚纱摄影预约平台 | https://github.com/vvsgxmn/WeddingPhoto |
 | 098 | 校园风采展示系统 | https://github.com/vvsgxmn/CampusShowcase |
+| 099 | 智能作业管理系统 | https://github.com/vvsgxmn/HomeworkManagement |
 
-合计 98 个，已关联 98 个。
+合计 99 个，已关联 99 个。
