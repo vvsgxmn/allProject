@@ -8,7 +8,7 @@
 
 ## 说明
 
-当前共收录 **101** 个项目，详见下表。
+当前共收录 **102** 个项目，详见下表。
 
 ## 项目列表
 
@@ -115,5 +115,6 @@
 | 099 | 智能作业管理系统 | https://github.com/vvsgxmn/HomeworkManagement |
 | 100 | 摄影约拍系统 | https://github.com/vvsgxmn/PhotoBooking |
 | 101 | 文具商城系统 | https://github.com/vvsgxmn/StationeryMall |
+| 102 | 论坛管理系统 | https://github.com/vvsgxmn/ForumManagement |
 
-合计 101 个，已关联 101 个。
+合计 102 个，已关联 102 个。
