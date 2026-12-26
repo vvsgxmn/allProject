@@ -8,7 +8,7 @@
 
 ## 说明
 
-当前共收录 **102** 个项目，详见下表。
+当前共收录 **103** 个项目，详见下表。
 
 ## 项目列表
 
@@ -116,5 +116,6 @@
 | 100 | 摄影约拍系统 | https://github.com/vvsgxmn/PhotoBooking |
 | 101 | 文具商城系统 | https://github.com/vvsgxmn/StationeryMall |
 | 102 | 论坛管理系统 | https://github.com/vvsgxmn/ForumManagement |
+| 103 | 观赏鱼销售系统 | https://github.com/vvsgxmn/OrnamentalFish |
 
-合计 102 个，已关联 102 个。
+合计 103 个，已关联 103 个。
