@@ -8,7 +8,7 @@
 
 ## 说明
 
-当前共收录 **103** 个项目，详见下表。
+当前共收录 **104** 个项目，详见下表。
 
 ## 项目列表
 
@@ -117,5 +117,6 @@
 | 101 | 文具商城系统 | https://github.com/vvsgxmn/StationeryMall |
 | 102 | 论坛管理系统 | https://github.com/vvsgxmn/ForumManagement |
 | 103 | 观赏鱼销售系统 | https://github.com/vvsgxmn/OrnamentalFish |
+| 104 | 产业园区公寓管理系统 | https://github.com/vvsgxmn/ParkApartment |
 
-合计 103 个，已关联 103 个。
+合计 104 个，已关联 104 个。
